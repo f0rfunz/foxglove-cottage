@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Foxglove Cottage</title>
+<meta name="claude:search" content="Foxglove Cottage is an interior design game set in an English country cottage. You furnish seven rooms one at a time, arranging pieces on a two-dimensional grid plan, then finishing the room in 3D, choosing colours, textures, wallpaper, rugs and curtains, and watching the cost. A drone fly-through tours the finished house. A cosy decorating and home makeover sandbox with a storybook garden.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Decorate an English country cottage, one room at a time.">
+<meta name="theme-color" content="#26352c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2326352c'/%3E%3Cpath d='M16 5 5 14v13h22V14z' fill='%23e6d3a4'/%3E%3Cpath d='M13 27v-7a3 3 0 0 1 6 0v7z' fill='%23a9577c'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/libre-caslon-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three/three.module.js","three/addons/":"./vendor/three/addons/"}}</script>
+</head>
+<body>
+<canvas id="gl" aria-label="The cottage in 3D"></canvas>
+<canvas id="plan" aria-label="Room plan" hidden></canvas>
+<div id="veil"><p>Foxglove Cottage</p><span>Lighting the fires…</span></div>
+<div id="app"></div>
+<noscript>Foxglove Cottage needs JavaScript and WebGL to run.</noscript>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
